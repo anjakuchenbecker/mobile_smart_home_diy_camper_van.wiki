@@ -6,7 +6,7 @@ Used components
 - Jumper Wires
 
 Connection Diagram
-![Conncetion Diagram](docs/mobile_smart_home_diy_camper_van_example_sketch_connection_diagram_four_daisy-chained_74HC165_shift_registers.png)
+![](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/docs/mobile_smart_home_diy_camper_van_example_sketch_connection_diagram_four_daisy-chained_74HC165_shift_registers.png)
 
 Example sketch
 TBD
