@@ -2,6 +2,6 @@ Here you find some example sketches with respect to different topics, which are 
 
 
 * [Four Daisy Chained 74HC165 Shift Registers (Multiple Shift Registers)](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/wiki/Four-Daisy-Chained-74HC165-Shift-Registers-(Multiple-Shift-Registers))
-* [1.8 SPI TFT Display ST7735 128x160 pixel with progammatic backlight control](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/wiki/1.8-SPI-TFT-Display-ST7735-128x160-pixel-with-progammatic-backlight-control)
+* [1.8 SPI TFT Display ST7735 128x160 pixel with progammatic backlight control](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/wiki/1.8-SPI-TFT-Display-ST7735-128x160-pixel-with-programmatic-backlight-control)
 
 
