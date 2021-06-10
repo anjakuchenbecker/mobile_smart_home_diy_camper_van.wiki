@@ -15,6 +15,10 @@ With this setup, you can connect up to 32 buttons (in combination with 10K resis
 - 1 x Breadboard
 - Jumper Wires
 
+## Component gallery
+<img src="https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/components/74HC165_shift_register.jpg" width="200">
+<img src="https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/components/Momentary_Push_Button_12mm.jpg" width="200">
+
 # Connection Diagram
 ![](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/docs/mobile_smart_home_diy_camper_van_example_sketch_connection_diagram_four_daisy-chained_74HC165_shift_registers.png)
 
