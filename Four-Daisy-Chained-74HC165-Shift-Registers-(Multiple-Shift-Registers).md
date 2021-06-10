@@ -9,6 +9,7 @@ With this setup, you can connect up to 32 buttons (in combination with 10K resis
 
 # Used components
 - 1 x Arduino Mega 2560 compatible microcontroller board (ELEGOO Mega2560 R3)
+- 4 x 74HC165 Shift Register
 - 1 x Momentary Push Button (12mm)
 - 1 x 10K Resistor (pull down resistor usage)
 - 1 x Breadboard
