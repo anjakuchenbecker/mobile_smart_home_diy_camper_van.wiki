@@ -2,7 +2,7 @@
 I'm illustrating here, how you can daisy-chain four 74HC165N shift registers.
 I used this construction for my two control units (sideboard and bedroom) as they are 14 Momentary Push Buttons installed on each (28 in total), to use as less as possible digital pins on the Arduino Mega.
 
-With this setup, you can connect up to 32 buttons (in combination with a 10K resistor as pull down resistor), during consuming only four (!) digital pins.
+With this setup, you can connect up to 32 buttons (in combination with 10K resistors as pull down resistor), during consuming only four (!) digital pins.
 
 # Notes
 - Unused (means no button is connected) parallel data inputs (D0-D7) must be connect to GND!
