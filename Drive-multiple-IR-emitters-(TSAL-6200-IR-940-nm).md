@@ -25,7 +25,7 @@ With this setup you can share the digital pin signal (in my case this is pin D9)
 <img src="https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/components/npn-transistor_pn2222.jpg" width="200">
 
 # Connection Diagram
-![](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/docs/xxx.png)
+![](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/docs/mobile_smart_home_diy_camper_van_example_sketch_connection_diagram_multiple_ir_emitters_tsal_6200ir_940_nm.png)
 
 # Example sketch
 [multiple_ir_emitters_tsal_6200ir_940_nm.ino](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/example_sketches/multiple_ir_emitters_tsal_6200ir_940_nm/multiple_ir_emitters_tsal_6200ir_940_nm.ino)
