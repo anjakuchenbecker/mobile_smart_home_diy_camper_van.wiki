@@ -8,7 +8,7 @@ Because three of the four lamps are from the same vendor (iDual) and their conce
 With this setup you can share the digital pin signal (in my case this is pin D9), which sends the IR signals, between all units. Meaning you can drive your IR emitter units with one popular library for sending IR signals, as when you driving only one IR emitter unit.
 
 # Notes
-- Calculation of the resistors for the IR emitter units is depicted on the conncetion diagram
+- Calculation of the resistors for the IR emitter units is depicted on the connection diagram
 - Add more IR emitter units if you like, for each new unit you need one additional digital pin on the arduino
 
 # Used components
