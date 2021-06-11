@@ -28,4 +28,7 @@ With this setup you can share the digital pin signal (in my case this is pin D9)
 ![](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/docs/xxx.png)
 
 # Example sketch
-[four_daisy_chained_shift_registers_74HC165N.ino](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/example_sketches/xxx/xxx.ino)
+[multiple_ir_emitters_tsal_6200ir_940_nm.ino](https://github.com/anjakuchenbecker/mobile_smart_home_diy_camper_van/blob/main/example_sketches/multiple_ir_emitters_tsal_6200ir_940_nm/multiple_ir_emitters_tsal_6200ir_940_nm.ino)
+
+### Used libraries
+- *IRremote* by shirriff, z3t0, Armin Joachimsmeyer for IR communication integration: https://github.com/Arduino-IRremote/Arduino-IRremote
